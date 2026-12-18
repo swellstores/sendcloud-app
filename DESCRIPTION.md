@@ -6,4 +6,4 @@ Connect your Swell store to Sendcloud to send orders there automatically and get
 - **Tracking in Swell:** Sendcloud's webhook keeps each order's parcel status, carrier, tracking number and tracking link up to date on a Sendcloud tab on the order.
 - **Automatic fulfillment:** when a label is created in Sendcloud, the order is fulfilled in Swell with the carrier, shipping method and tracking number.
 - **Cancellations:** canceled Swell orders are removed from Sendcloud's Incoming Orders, and canceled parcels cancel the matching Swell shipment.
-- **Simple setup:** add your Sendcloud API keys and integration ID, then paste the webhook URL into your Sendcloud integration.
+- **Setup:** add your Sendcloud API keys and integration ID, then paste the webhook URL into your Sendcloud integration.

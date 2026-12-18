@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Sendcloud",
-  "description": "Send orders to Sendcloud (API v3) and sync tracking back to Swell. Create an integration in Sendcloud → Settings → Integrations → Sendcloud API and set its webhook URL using the pattern below.",
+  "description": "Create an integration in Sendcloud → Settings → Integrations → Sendcloud API and set its webhook URL using the pattern below.",
   "actions": [
     {
       "id": "test_connection",
@@ -22,14 +22,13 @@
       "id": "secret_key",
       "label": "Secret Key",
       "type": "secret",
-      "description": "Also used to verify the Sendcloud-Signature of incoming webhooks",
       "required": true
     },
     {
       "id": "integration_id",
       "label": "Integration ID",
       "type": "number",
-      "description": "ID of your Sendcloud API integration (shown in the integration's URL in the Sendcloud panel). Orders appear under this integration.",
+      "description": "Shown in the integration's URL in the Sendcloud panel. Orders appear under this integration.",
       "required": true
     },
     {
@@ -37,7 +36,7 @@
       "label": "Webhook URL",
       "type": "short_text",
       "readonly": true,
-      "description": "Pattern of the webhook URL. Replace {store-id} with your store ID and {public-key} with your Swell public key, then paste it into Sendcloud → Settings → Integrations → Sendcloud API → Webhook URL and enable webhook feedback.",
+      "description": "Replace {store-id} with your store ID and {public-key} with your Swell public key, then paste it into Sendcloud → Settings → Integrations → Sendcloud API → Webhook URL and enable webhook feedback.",
       "default": "https://{store-id}:{public-key}@{store-id}.swell.store/functions/sendcloud/sendcloud-webhook",
       "placeholder": "https://{store-id}:{public-key}@{store-id}.swell.store/functions/sendcloud/sendcloud-webhook"
     },
@@ -45,7 +44,7 @@
       "id": "webhook_signature_key",
       "label": "Webhook Signature Key",
       "type": "secret",
-      "description": "Optional. Only if your Sendcloud integration shows a separate Webhook Signature Key; otherwise the Secret Key is used."
+      "description": "Only if your Sendcloud integration shows a separate one; otherwise the Secret Key is used"
     },
     {
       "id": "sync_on",
@@ -67,7 +66,7 @@
       "id": "shipping_option_code",
       "label": "Default shipping option code",
       "type": "short_text",
-      "description": "Optional. Preselects a Sendcloud shipping option on each order, e.g. postnl:standard"
+      "description": "Preselected on each order in Sendcloud, e.g. postnl:standard"
     },
     {
       "id": "default_weight",
@@ -81,7 +80,6 @@
       "label": "Create Swell shipment when label is created",
       "type": "boolean",
       "ui": "toggle",
-      "description": "Fulfills the order in Swell with the Sendcloud tracking number",
       "default": true
     },
     {
