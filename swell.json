@@ -10,28 +10,28 @@
 	"permissions": [],
 	"images": [
 		{
-			"id": "orders-to-sendcloud",
-			"title": "Paid orders, ready to ship",
-			"description": "Paid orders land in Sendcloud's Incoming Orders with the address, items and weights, ready for a label.",
-			"image_src": "assets/screenshots/1-orders-to-sendcloud.png"
+			"id": "cover",
+			"title": "Sendcloud for Swell",
+			"description": "Paid orders go straight to Sendcloud, and come back fulfilled with their carrier and tracking number.",
+			"image_src": "assets/screenshots/1-cover.png"
 		},
 		{
-			"id": "tracking-on-order",
-			"title": "Parcel status on every order",
-			"description": "Sendcloud keeps the status, carrier and tracking link up to date on a Sendcloud tab in Swell.",
-			"image_src": "assets/screenshots/2-tracking-on-the-order.png"
+			"id": "how-it-works",
+			"title": "From paid order to tracked parcel",
+			"description": "Orders arrive in Sendcloud's Incoming Orders with the address, items and weights. Create the label, and the Swell order is fulfilled.",
+			"image_src": "assets/screenshots/2-how-it-works.png"
 		},
 		{
-			"id": "fulfilled-automatically",
-			"title": "Label created, order fulfilled",
-			"description": "The Swell order gets a shipment with the carrier, shipping method and tracking number.",
-			"image_src": "assets/screenshots/3-fulfilled-automatically.png"
+			"id": "order-list",
+			"title": "Parcel status in your order list",
+			"description": "See which orders were sent to Sendcloud, which have a label, and which parcels are on their way or delivered.",
+			"image_src": "assets/screenshots/3-order-list.png"
 		},
 		{
-			"id": "setup",
-			"title": "Connected in a few minutes",
-			"description": "Add your Sendcloud API keys and integration ID, then paste the webhook URL into Sendcloud.",
-			"image_src": "assets/screenshots/4-setup.png"
+			"id": "on-the-order",
+			"title": "Follow the parcel without leaving Swell",
+			"description": "Each order's Sendcloud tab shows the parcel's status, carrier and tracking number, and whether its Swell shipment was created.",
+			"image_src": "assets/screenshots/4-on-the-order.png"
 		}
 	]
 }
